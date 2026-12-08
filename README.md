@@ -72,7 +72,7 @@ Censys is an internet intelligence and attack surface management platform that c
 
 Everything profiled for Censys is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/censys/](https://apis.io/providers/censys/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (16)
 
 - [Censys Account Management API](https://apis.io/apis/censys/censys-account-management-api/) — Endpoints related to the Account Management product
 - [Censys Adversary Investigation API](https://apis.io/apis/censys/censys-adversary-investigation-api/) — Endpoints related to the Adversary Investigation product
@@ -88,10 +88,18 @@ Everything profiled for Censys is published on APIs.io rather than in this repos
 - [Censys Supply Chain Intelligence API](https://apis.io/apis/censys/censys-supply-chain-intelligence-api/) — Endpoints related to the Supply Chain Intelligence product
 - [Censys Tags and Comments API](https://apis.io/apis/censys/censys-tags-and-comments-api/) — Endpoints related to asset tagging and commenting
 - [Censys Threat Hunting API](https://apis.io/apis/censys/censys-threat-hunting-api/) — Endpoints related to the Adversary Investigation product
+- [Censys Exposure Management API](https://apis.io/apis/censys/censys-exposure-management-api/) — Endpoints related to the Exposure Management product
+- [Censys Supplier Risk API](https://apis.io/apis/censys/censys-supplier-risk-api/) — Endpoints related to the Supplier Risk product
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Censys Webhooks](https://apis.io/asyncapis/censys/censys-webhooks/)
 
 #### Agentic access (1)
 
@@ -99,7 +107,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Censys Agentic Access](https://apis.io/agentic-access/censys/censys-agentic-access/)
 
-#### JSON Schema (1151)
+#### JSON Schema (1197)
 
 The data models the API reads and writes.
 
@@ -128,7 +136,7 @@ The data models the API reads and writes.
 - [CertificateRevocation](https://apis.io/schemas/censys/asset-graph-certificaterevocation/)
 - [CertificateRevocation_RevocationInfo](https://apis.io/schemas/censys/asset-graph-certificaterevocation-revocationinfo/)
 - [CheckpointTopology](https://apis.io/schemas/censys/asset-graph-checkpointtopology/)
-- …and 1126 more published on APIs.io
+- …and 1172 more published on APIs.io
 
 #### JSON Structure (1151)
 
@@ -237,11 +245,31 @@ Postman and Open Collection request collections.
 - [Asset Graph Account Management Graph Executions API](https://apis.io/collections/censys/postman-censys-graph-executions-api/)
 - …and 7 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Censys Account Management Api Phrasing Overlay](https://apis.io/overlays/censys/censys-account-management-api-phrasing-overlay/)
+- [Censys Adversary Investigation Api Phrasing Overlay](https://apis.io/overlays/censys/censys-adversary-investigation-api-phrasing-overlay/)
+- [Censys Asset Graphs Api Phrasing Overlay](https://apis.io/overlays/censys/censys-asset-graphs-api-phrasing-overlay/)
+- [Censys Assets Api Phrasing Overlay](https://apis.io/overlays/censys/censys-assets-api-phrasing-overlay/)
+- [Censys Collections Api Phrasing Overlay](https://apis.io/overlays/censys/censys-collections-api-phrasing-overlay/)
+- [Censys Excluded Assets Api Phrasing Overlay](https://apis.io/overlays/censys/censys-excluded-assets-api-phrasing-overlay/)
+- [Censys Global Data Api Phrasing Overlay](https://apis.io/overlays/censys/censys-global-data-api-phrasing-overlay/)
+- [Censys Graph Executions Api Phrasing Overlay](https://apis.io/overlays/censys/censys-graph-executions-api-phrasing-overlay/)
+- [Censys Risks Api Phrasing Overlay](https://apis.io/overlays/censys/censys-risks-api-phrasing-overlay/)
+- [Censys Seeds Api Phrasing Overlay](https://apis.io/overlays/censys/censys-seeds-api-phrasing-overlay/)
+- [Censys Shards Api Phrasing Overlay](https://apis.io/overlays/censys/censys-shards-api-phrasing-overlay/)
+- [Censys Supply Chain Intelligence Api Phrasing Overlay](https://apis.io/overlays/censys/censys-supply-chain-intelligence-api-phrasing-overlay/)
+- [Censys Tags And Comments Api Phrasing Overlay](https://apis.io/overlays/censys/censys-tags-and-comments-api-phrasing-overlay/)
+- [Censys Threat Hunting Api Phrasing Overlay](https://apis.io/overlays/censys/censys-threat-hunting-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Censys — jsonschema rules](https://apis.io/rules/censys/censys-jsonschema-spectral-rules/)
+- [Censys API Rules](https://apis.io/rules/censys/censys-rules/)
 - [Censys API Rules](https://apis.io/rules/censys/censys-spectral-rules/)
 
 #### Security (3)
@@ -275,7 +303,11 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://censys.com)
+- [Documentation](https://docs.censys.com/)
+- [Getting started](https://docs.censys.com/docs/platform-quickstart-guide)
+- [API reference](https://docs.censys.com/reference/get-started)
 - [Pricing](https://censys.com/pricing/)
+- [Sign up](https://censys.com/register-a-deal/)
 - [Support](https://support.censys.io)
 - [Blog](https://censys.com/blog/)
 - [Terms of service](https://censys.com/terms-of-service/)
@@ -285,18 +317,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.5** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 68.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 61.7 |
+| Contract quality | 77.5 |
 | Contract governance | 27.3 |
-| Operational transparency | 44.7 |
-| Developer ergonomics | 67.9 |
-| Access clarity | 52.6 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 70.2 |
+| Access clarity | 83.0 |
 
-**Agent readiness 26.7** — agent-aware
+**Agent readiness 28.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -307,7 +339,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -321,6 +353,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
